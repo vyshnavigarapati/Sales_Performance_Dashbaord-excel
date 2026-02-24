@@ -27,6 +27,9 @@ It analyzes sales performance, customer behavior, and shipping efficiency.
 - Analyzed customer purchase behavior
 - Evaluated delivery performance
 - Tracked overall business growth
+- <img width="1809" height="1020" alt="Screenshot 2026-02-24 125452" src="https://github.com/user-attachments/assets/00a28f6e-3fed-4d6d-be12-d0cca334963f" />
+<img width="1809" height="1020" alt="Screenshot 2026-02-24 125452" src="https://github.com/user-attachments/assets/00a28f6e-3fed-4d6d-be12-d0cca334963f" />
+
 
 ## 📂 File
 - `ecommerce-dashboard.xlsx`
